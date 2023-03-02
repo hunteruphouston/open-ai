@@ -132,7 +132,7 @@ _Linux or macOS_
 ```shell
 export OPENAI_API_KEY=sk-gjtv.....
 ```
-> Getting issues while setting up env? Please read the [article](https://help.openai.com/en/articles/5112595-best-practices-for-api-key-safety).
+> Getting issues while setting up env? Please read the [article](https://help.openai.com/en/articles/5112595-best-practices-for-api-key-safety) or you can check my [StackOverflow answer](https://stackoverflow.com/a/73904271/15196622) for the Windows® ENV setup.
 
 Create your `index.php` file and paste the following code part into the file.
 
@@ -416,26 +416,6 @@ $classification = $open_ai->classification([
     'query' => 'It is a raining day =>(',
     'search_model' => 'ada',
     'model' => 'curie',
-]);
-```
-
-## Chat
-
-Given a chat conversation, the model will return a chat completion response.
-
- ```php
-$complete = $open_ai->chat([
-    'model' => 'gpt-3.5-turbo',
-    'messages' => [
-        [
-            "role" => "user", 
-            "content" => "Hello!"
-        ]
-    ],
-    'temperature' => 1.0,
-    'max_tokens' => 4096,
-    'frequency_penalty' => 0,
-    'presence_penalty' => 0,
 ]);
 ```
 
