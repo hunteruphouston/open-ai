@@ -481,9 +481,8 @@ class OpenAi
     public function setHeader(array $header)
     {
         if ($header) {
-            foreach ($header as $key => $value) {
-                $this->headers[$key] = $value;
-            }
+            [$key, $value] = $header;
+            $this->headers[$key] = $value;
         }
     }
 
